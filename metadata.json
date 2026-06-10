@@ -1,0 +1,6 @@
+{
+  "name": "S.FOOD AND CO.",
+  "description": "Hai Na Good - An ultra-premium, full-featured multi-role delivery platform for Customers, Restaurant and Delivery partners, and Admins, styled beautifully in the light Editorial Aesthetic theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
